@@ -51,7 +51,7 @@ src/
 
 ---
 
-## ⚙️ Installation & Setup Instructions
+##  Installation & Setup Instructions
 
 1. **Clone or extract the repository** and navigate into the project directory:
    ```bash
