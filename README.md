@@ -1,10 +1,10 @@
-# 🎓 Student Management Dashboard
+#  Student Management Dashboard
 
 A modern **Student Management Dashboard** built with **React**, **Vite**, **Redux Toolkit**, **RTK Query**, and **Tailwind CSS** to manage student records globally without prop drilling.
 
 ---
 
-## 🚀 Features
+##  Features
 
 - **Global Redux Store:** Configured with `configureStore()` and connected via `<Provider>` (`src/app/store.js`).
 - **Complete Student CRUD (`studentSlice.js`):**
@@ -22,7 +22,7 @@ A modern **Student Management Dashboard** built with **React**, **Vite**, **Redu
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **React 18** + **Vite**
 - **Redux Toolkit (`@reduxjs/toolkit`)** & **React-Redux (`react-redux`)**
@@ -31,7 +31,7 @@ A modern **Student Management Dashboard** built with **React**, **Vite**, **Redu
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 src/
@@ -69,6 +69,7 @@ src/
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
-> *(Add screenshots of your Dashboard, Add/Edit Student Form, Search/Department Filter, and Delete Confirmation Dialog before pushing to GitHub)*
+<img width="1882" height="861" alt="Screenshot 2026-12-05 194653" src="https://github.com/user-attachments/assets/120077bd-8345-478a-81d5-48609a3a3c25" />
+<img width="1906" height="976" alt="Screenshot 2026-12-05 194717" src="https://github.com/user-attachments/assets/486d201a-cbdc-4a1c-98e3-43521f36c85f" />
